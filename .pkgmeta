@@ -1,0 +1,6 @@
+package-as: WrongSpecAlert
+
+ignore:
+  - .git
+  - .github
+  - README.md

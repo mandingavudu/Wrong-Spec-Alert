@@ -1,0 +1,9 @@
+## Interface: 120005
+## Title: Wrong Spec Alert
+## Notes: Warns when your active specialization does not match your assigned group role.
+## Author: Diogo
+## Version: @project-version@
+## X-License: MIT
+## X-Curse-Project-ID: 1601204
+
+WrongSpecAlert.lua
