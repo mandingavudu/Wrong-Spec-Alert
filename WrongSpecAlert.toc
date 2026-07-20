@@ -1,9 +1,30 @@
 ## Interface: 120005
 ## Title: Wrong Spec Alert
+## Title-deDE: Falsche Spezialisierungswarnung
+## Title-esES: Alerta de especialización incorrecta
+## Title-esMX: Alerta de especialización incorrecta
+## Title-frFR: Alerte mauvaise spécialisation
+## Title-itIT: Avviso specializzazione errata
+## Title-ptBR: Alerta de Especialização Errada
+## Title-ruRU: Оповещение о неверной специализации
+## Title-koKR: 잘못된 전문화 경고
+## Title-zhCN: 专精错误警报
+## Title-zhTW: 專精錯誤警報
 ## Notes: Warns when your active specialization does not match your assigned group role.
+## Notes-deDE: Warnt, wenn deine aktive Spezialisierung nicht zu deiner zugewiesenen Gruppenrolle passt.
+## Notes-esES: Avisa cuando tu especialización activa no coincide con tu rol de grupo asignado.
+## Notes-esMX: Avisa cuando tu especialización activa no coincide con tu rol de grupo asignado.
+## Notes-frFR: Avertit lorsque votre spécialisation active ne correspond pas à votre rôle de groupe assigné.
+## Notes-itIT: Avvisa quando la tua specializzazione attiva non corrisponde al ruolo di gruppo assegnato.
+## Notes-ptBR: Avisa quando sua especialização ativa não corresponde à sua função de grupo atribuída.
+## Notes-ruRU: Предупреждает, если ваша активная специализация не соответствует назначенной роли в группе.
+## Notes-koKR: 현재 전문화가 배정된 파티 역할과 일치하지 않을 때 경고합니다.
+## Notes-zhCN: 当你的当前专精与分配的队伍职责不匹配时发出警报。
+## Notes-zhTW: 當你的目前專精與分配的隊伍職責不符時發出警報。
 ## Author: Diogo
 ## Version: @project-version@
 ## X-License: MIT
 ## X-Curse-Project-ID: 1601204
 
+Localization.lua
 WrongSpecAlert.lua

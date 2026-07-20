@@ -11,6 +11,7 @@ A World of Warcraft: Midnight addon that warns when your assigned group role doe
 - Shows a large two-line red message for five seconds, prints a chat message, and plays the raid-warning sound on a mismatch.
 - Ignores unassigned roles.
 - Warns once per mismatch until your role or specialization changes.
+- Localized for every World of Warcraft client language.
 
 ### Commands
 

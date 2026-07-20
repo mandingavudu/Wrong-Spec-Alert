@@ -1,4 +1,5 @@
-local ADDON_NAME = ...
+local ADDON_NAME, ns = ...
+local L = ns.L
 
 local frame = CreateFrame("Frame")
 local checkGeneration = 0
@@ -35,13 +36,13 @@ end
 
 local function warn(selectedRole, specName, specRole)
     local message = string.format(
-        "Wrong spec: %s is %s, you are %s",
+        L.WARN_MESSAGE,
         specName,
         ROLE_NAMES[specRole] or specRole,
         ROLE_NAMES[selectedRole] or selectedRole
     )
 
-    DEFAULT_CHAT_FRAME:AddMessage("|cffff2020Wrong Spec Alert:|r " .. message)
+    DEFAULT_CHAT_FRAME:AddMessage("|cffff2020" .. L.CHAT_PREFIX .. "|r " .. message)
     warningSequence = warningSequence + 1
     local sequence = warningSequence
 
@@ -124,5 +125,5 @@ SlashCmdList.WRONGSPECALERT = function(command)
         return
     end
 
-    print(string.format("%s: use /wsa", ADDON_NAME))
+    print(string.format(L.USAGE, ADDON_NAME))
 end

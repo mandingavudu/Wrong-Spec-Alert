@@ -1,3 +1,8 @@
+# 1.1.0
+
+- Added localization for all World of Warcraft client locales.
+- Moved addon-owned strings into a dedicated localization file.
+
 # 1.0.0
 
 - Added automatic instance role/spec mismatch detection.
