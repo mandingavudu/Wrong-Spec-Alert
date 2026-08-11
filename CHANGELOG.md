@@ -1,3 +1,7 @@
+# 1.2.0
+
+- Updated World of Warcraft: Midnight compatibility for patch 12.1.
+
 # 1.1.0
 
 - Added localization for all World of Warcraft client locales.

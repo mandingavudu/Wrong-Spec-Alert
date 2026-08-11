@@ -1,4 +1,4 @@
-## Interface: 120005
+## Interface: 120100
 ## Title: Wrong Spec Alert
 ## Title-deDE: Falsche Spezialisierungswarnung
 ## Title-esES: Alerta de especialización incorrecta
