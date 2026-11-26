@@ -1,3 +1,7 @@
+# 1.2.1
+
+- Sync the CurseForge project description from the released README after each successful upload. The release workflow also supports manual description-only updates.
+
 # 1.2.0
 
 - Updated World of Warcraft: Midnight compatibility for patch 12.1.
