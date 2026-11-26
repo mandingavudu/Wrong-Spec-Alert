@@ -1,3 +1,7 @@
+# 1.2.2
+
+- Update the MIT license copyright notice to 2026 mandingavudu.
+
 # 1.2.1
 
 - Sync the CurseForge project description from the released README after each successful upload. The release workflow also supports manual description-only updates.
