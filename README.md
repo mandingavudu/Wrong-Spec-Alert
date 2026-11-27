@@ -2,7 +2,7 @@
 
 ## English
 
-A World of Warcraft: Midnight 12.1 addon that warns when your assigned group role does not match your active specialization.
+A World of Warcraft Retail addon that warns when your assigned group role does not match your active specialization.
 
 ### Behavior
 
@@ -19,7 +19,7 @@ A World of Warcraft: Midnight 12.1 addon that warns when your assigned group rol
 
 ## Português
 
-Addon para World of Warcraft: Midnight 12.1 que avisa quando a função atribuída ao jogador não corresponde à especialização ativa.
+Addon para World of Warcraft Retail que avisa quando a função atribuída ao jogador não corresponde à especialização ativa.
 
 ### Comportamento
 
